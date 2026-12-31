@@ -1,0 +1,17 @@
+# API
+- GET /health
+- POST /api/auth/register
+- POST /api/auth/login
+- POST /api/analysis/text
+- GET /api/analysis/history
+- DELETE /api/analysis/{aid}
+- GET /api/analysis/{aid}/report
+- POST /api/analysis/url
+- PUT /api/analysis/{aid}/checklist
+- PUT /api/users/me
+- POST /api/contact
+- POST /api/auth/forgot-password
+- POST /api/auth/reset-password
+- DELETE /api/users/me
+- POST /api/extract/pdf
+- POST /api/analysis/{aid}/summary
